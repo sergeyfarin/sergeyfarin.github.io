@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineNuxtConfig({
-  compatibilityDate: '2026-07-07',
+  compatibilityDate: '2026-12-22',
   modules: [
     '@nuxt/eslint'
   ],
@@ -13,6 +13,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
+      htmlAttrs: { lang: 'en' },
       title: 'nuxt-sergey',
       meta: [
         { charset: 'utf-8' },

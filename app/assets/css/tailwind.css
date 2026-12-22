@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Quicksand', var(--font-sans);
+
+  --color-brand: #3b8070;
+  --color-ink: #35495e;
+  --color-ink-muted: #526488;
+
+  --animate-appear: appear 1s;
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+    word-spacing: 1px;
+  }
+}
+
+@utility button-outline {
+  @apply inline-block rounded-sm border px-[30px] py-2.5 hover:text-white;
+}
